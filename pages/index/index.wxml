@@ -1,0 +1,14 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <view class="title">指尖冠军</view>
+  <view class="subtitle">绘制图形 · 物理掉落 · 闯关挑战</view>
+  
+  <view class="start-btn" bindtap="startGame">开始游戏</view>
+  
+  <view class="info">
+    <view class="info-title">游戏说明</view>
+    <view class="info-text">1. 点击屏幕绘制任意图形</view>
+    <view class="info-text">2. 松手后图形会受重力掉落</view>
+    <view class="info-text">3. 让金色小球到达左侧绿色区域即可通关</view>
+  </view>
+</view>

@@ -1,0 +1,35 @@
+<!--pages/game/game.wxml-->
+<view class="game-container">
+  <view class="header">
+    <view class="level-info">关卡 {{level}}/{{maxLevel}}</view>
+    <view class="target-hint">→ 目标：让球到达左侧绿色区域</view>
+  </view>
+  
+  <canvas 
+    id="game-canvas"
+    canvas-id="gameCanvas"
+    class="game-canvas"
+    bindtouchstart="onTouchStart"
+    bindtouchmove="onTouchMove"
+    bindtouchend="onTouchEnd"
+  ></canvas>
+
+  <!-- 胜利/失败弹窗 -->
+  <view class="modal" wx:if="{{gameState === 'win' || gameState === 'lose'}}">
+    <view class="modal-content">
+      <view class="modal-title">{{gameState === 'win' ? '🎉 通关!' : '😢 失败'}}</view>
+      <view class="modal-message">{{message}}</view>
+      <view class="modal-buttons">
+        <button class="btn retry" bindtap="retry" wx:if="{{gameState === 'lose'}}">重试</button>
+        <button class="btn next" bindtap="nextLevel" wx:if="{{gameState === 'win'}}">
+          {{level < maxLevel ? '下一关' : '重新开始'}}
+        </button>
+      </view>
+    </view>
+  </view>
+
+  <!-- 操作提示 -->
+  <view class="hint" wx:if="{{gameState === 'playing'}}">
+    在屏幕上绘制图形，让球掉落到左侧 🎯
+  </view>
+</view>

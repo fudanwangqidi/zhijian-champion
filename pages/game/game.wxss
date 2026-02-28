@@ -1,0 +1,107 @@
+/* pages/game/game.wxss */
+.game-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #1a1a2e;
+  overflow: hidden;
+}
+
+.header {
+  padding: 20rpx 30rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.level-info {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #ffd93d;
+}
+
+.target-hint {
+  font-size: 24rpx;
+  color: #00ff88;
+}
+
+.game-canvas {
+  flex: 1;
+  width: 100%;
+  background: #1a1a2e;
+}
+
+.hint {
+  position: absolute;
+  bottom: 40rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 20rpx 40rpx;
+  background: rgba(255, 107, 107, 0.9);
+  color: white;
+  border-radius: 30rpx;
+  font-size: 26rpx;
+  white-space: nowrap;
+}
+
+/* 弹窗样式 */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.modal-content {
+  background: linear-gradient(135deg, #2d2d44 0%, #1a1a2e 100%);
+  padding: 60rpx 50rpx;
+  border-radius: 30rpx;
+  text-align: center;
+  border: 2rpx solid #4a4a6a;
+  min-width: 400rpx;
+}
+
+.modal-title {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #ffd93d;
+  margin-bottom: 20rpx;
+}
+
+.modal-message {
+  font-size: 28rpx;
+  color: #aaa;
+  margin-bottom: 40rpx;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 20rpx;
+  justify-content: center;
+}
+
+.btn {
+  padding: 20rpx 50rpx;
+  border-radius: 40rpx;
+  font-size: 28rpx;
+  border: none;
+  color: white;
+}
+
+.btn.retry {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a5a 100%);
+}
+
+.btn.next {
+  background: linear-gradient(135deg, #00ff88 0%, #00cc6a 100%);
+  color: #1a1a2e;
+  font-weight: bold;
+}

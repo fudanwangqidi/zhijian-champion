@@ -1,0 +1,60 @@
+/* pages/index/index.wxss */
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
+  padding: 50rpx;
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 80rpx;
+  font-weight: bold;
+  color: #ffd93d;
+  text-shadow: 0 0 20rpx rgba(255, 217, 61, 0.5);
+  margin-bottom: 20rpx;
+}
+
+.subtitle {
+  font-size: 28rpx;
+  color: #aaa;
+  margin-bottom: 80rpx;
+}
+
+.start-btn {
+  width: 300rpx;
+  height: 100rpx;
+  line-height: 100rpx;
+  text-align: center;
+  background: linear-gradient(135deg, #00ff88 0%, #00cc6a 100%);
+  color: #1a1a2e;
+  font-size: 36rpx;
+  font-weight: bold;
+  border-radius: 50rpx;
+  box-shadow: 0 10rpx 30rpx rgba(0, 255, 136, 0.3);
+  margin-bottom: 80rpx;
+}
+
+.info {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20rpx;
+  padding: 30rpx;
+}
+
+.info-title {
+  font-size: 28rpx;
+  color: #ffd93d;
+  margin-bottom: 20rpx;
+  font-weight: bold;
+}
+
+.info-text {
+  font-size: 24rpx;
+  color: #888;
+  line-height: 1.8;
+}
